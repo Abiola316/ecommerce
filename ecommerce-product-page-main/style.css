@@ -1,0 +1,167 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ body{
+    background-color: white;
+ }
+
+ header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 40px;
+    margin-right: 50px;
+    padding: 30px;
+    border-bottom-style:ridge ;
+ }
+
+ .girl img{
+    margin: 10px;
+   
+ }
+    
+ ul{
+    list-style: none;
+ }
+
+ li{
+    display: inline;
+ }
+ 
+ li a{
+    text-decoration: none;
+    color: aquamarine;
+    margin: 20px 10px;
+ }
+
+ section{
+    display: flex;
+    margin: 40px;
+ }
+
+ .lord{
+    margin: 40px;
+    width: 400x;
+    height: 350px;
+ 
+ }
+
+.queen img{
+   width: 100px;
+   border-radius: 20px;
+}
+
+
+ section main{
+    display: inline;
+    margin: 40px;
+    margin-top: 150px;
+    margin-right: 0;
+ }
+
+ h1{
+    text-decoration: solid;
+    font-size: 40px;
+    margin-bottom: 50px;
+ }
+
+ p{
+    margin-bottom: 50px;
+ }
+
+ aside{
+    display: flex;
+    align-items: center;
+ }
+
+ h2{
+    margin-right: 15px;
+ }
+
+ article{
+    background-color: black;
+    color: white;
+    padding: 3px;
+    border-radius: 5px;
+ }
+
+ article p{
+    margin: 0;
+ }
+
+
+ .lean{
+    display: flex;
+    gap: 10px;
+    text-decoration: none;
+    border: 0;
+    background-color: rgb(197, 204,209,0.76);
+    
+ }
+
+  footer ul{
+    display: flex;
+ }
+
+ .avb{
+   display: inline;
+   text-decoration: none;
+   border: 0;
+   background-color: whitesmoke;
+   margin:5px;
+   padding: 10px;
+   justify-content: center;
+   border-radius: 10px;
+   width: 100px;
+   height: 70px;
+ }
+
+ footer{
+    display: flex;
+    margin: 0;
+ }
+
+ @media only screen and (max-width:850px) {
+   .green a{
+      display: none;
+   }
+
+   .girl{
+      display: none;
+   }
+
+   section{
+      display: inline;
+   }
+
+   .lord{
+      width: 350px;
+      height: 350px;
+      margin: 10px;
+   }
+
+   .queen ul{
+      display: flex;
+   }
+
+   .queen img{
+      width: 78px;
+      margin: 5px;
+   }
+
+   .life{
+      font-size: 25px;
+   }
+
+   footer{
+      margin-left: 30px;
+   }
+
+   main h1{
+      width: 90%;
+   }
+   
+   }
+ 
